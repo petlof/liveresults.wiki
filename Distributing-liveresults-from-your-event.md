@@ -1,4 +1,3 @@
-# Distributing liveresults from your event
 The system currently supports uploading results from the Swedish OLA system and OLEinzel (and OLStaffel). Other system may work if they can produce export files in IOF-XML format like those exported by OLEinzel.
 
 The system exposes a public free api that can be used for 3:rd party developers that want to create applications using data from the liveresults (for example Apps for Mobile Phones).
