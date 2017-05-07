@@ -10,4 +10,10 @@ Below you can find guides how to upload for the implemented adapters
 
 # Events with many expected online viewers or customized layout
 
-If you host a big international event and expect a large number of online visitors or want to have a customized logotype on the liveresults-page there is a possibility to rent cloud-based servers to a low cost (about 10EUR for one week) that will handle the traffic and show your logo. Please contact peter @ lofas .se if your are interested in this.
+If you host a big international event and expect a large number of online visitors or want to have a customized logotype on the liveresults-page there is a possibility to rent cloud-based servers to a low cost (about 10EUR for one week) that will handle the traffic and show your logo. Please contact peter@lofas.se if your are interested in this.
+
+## Uploading from OE2010
+Liveresultat med Obasen/Emma och SportSoftware/OE2010 - instructions in Swedish
+Live results with Obasen/Emma and SportSoftware/OE2010 - instructions in English
+## Uploading from OLA
+Uploading from OLA
